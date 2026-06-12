@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroForte</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Cabeçalho -->
+    <header>
+        <div class="container">
+            <h1>AgroForte</h1>
+            <nav>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#produtos">Produtos</a></li>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Banner -->
+    <section id="home" class="banner">
+        <div class="container">
+            <h2>Fortalecendo sua produção agrícola</h2>
+            <p>Produtos e soluções inovadoras para o campo</p>
+            <a href="#produtos" class="btn">Conheça nossos produtos</a>
+        </div>
+    </section>
+
+    <!-- Produtos -->
+    <section id="produtos">
+        <div class="container">
+            <h2>Nossos Produtos</h2>
+            <div class="cards">
+                <div class="card">
+                    <h3>Fertilizantes</h3>
+                    <p>Alta qualidade para garantir o máximo rendimento de sua colheita.</p>
+                </div>
+                <div class="card">
+                    <h3>Defensivos</h3>
+                    <p>Proteção completa contra pragas e doenças agrícolas.</p>
+                </div>
+                <div class="card">
+                    <h3>Sementes</h3>
+                    <p>Sementes selecionadas para maior produtividade e resistência.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre -->
+    <section id="sobre">
+        <div class="container">
+            <h2>Sobre a AgroForte</h2>
+            <p>A AgroForte é líder em soluções agrícolas, fornecendo produtos de alta qualidade e suporte especializado para produtores rurais em todo o país.</p>
+        </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato">
+        <div class="container">
+            <h2>Contato</h2>
+            <form id="formContato">
+                <input type="text" id="nome" placeholder="Seu nome" required>
+                <input type="email" id="email" placeholder="Seu email" required>
+                <textarea id="mensagem" placeholder="Sua mensagem" required></textarea>
+                <button type="submit">Enviar</button>
+            </form>
+            <p id="resposta"></p>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 AgroForte. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
